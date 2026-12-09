@@ -32,5 +32,7 @@ jobs:
       - name: Evaluer la qualité du code
         run : |
           uv run pylint main.py --fail-under=5
+      - name: Test affichage métrique
+        run: uv run main.py
       - name: Display Python version
         run: python -c "import sys; print(sys.version)"
