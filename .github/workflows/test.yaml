@@ -37,5 +37,10 @@ jobs:
           uv run pylint main.py --fail-under=5
       - name: Test affichage métrique
         run: uv run main.py
+      - name: Créer un artefact pour les logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-recording
+          path: recoring.log
       - name: Display Python version
         run: python -c "import sys; print(sys.version)"
