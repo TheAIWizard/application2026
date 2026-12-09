@@ -41,6 +41,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: log-recording
-          path: recoring.log
+          path: recording.log
       - name: Display Python version
         run: python -c "import sys; print(sys.version)"
